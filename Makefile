@@ -1,6 +1,3 @@
-# Ethan Dinehart
-# 132223790
-
 CXX=g++ 														
 
 CXXFLAGS=-std=c++11 -Wall -Wextra -pthread -g
